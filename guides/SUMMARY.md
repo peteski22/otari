@@ -6,6 +6,7 @@
 * [Web search](web-search.md)
 * [Code execution](code-execution.md)
 * [MCP servers](mcp-servers.md)
+* [Share an MCP server with every workspace](share-an-mcp-server-with-every-workspace.md)
 * [Connect your account to an MCP server](connect-your-account-to-an-mcp-server.md)
 * [Connect an MCP server on a private network](connect-a-private-mcp-server.md)
 
@@ -20,6 +21,7 @@
 * [oh-my-pi](oh-my-pi.md)
 * [Hermes Agent](hermes.md)
 * [Mistral Vibe](vibe.md)
+* [DeepSeek Harness](deepseek-harness.md)
 * [Pydantic AI](pydantic-ai.md)
 * [LangChain](langchain.md)
 * [LangGraph](langgraph.md)
@@ -29,6 +31,7 @@
 * [Review usage and requests](review-usage-and-requests.md)
 * [Sessions](sessions.md)
 * [Import usage from outside Otari](external-usage.md)
+* [Read Otari from your agent](read-otari-from-your-agent.md)
 
 ## Control
 
